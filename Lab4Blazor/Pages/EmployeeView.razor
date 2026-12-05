@@ -1,0 +1,32 @@
+﻿@page "/EmployeeView"
+@using Lab4Blazor.DataAccess
+@using Lab4Blazor.DataAccess.Model
+@using System.ComponentModel.DataAnnotations
+@using System.Drawing
+
+@inject NavigationManager NavigationManager
+
+<PageTitle>Список работников</PageTitle>
+
+<h1>Список работников</h1>
+
+
+
+@code
+{
+    private List<Employee> AllEmployees = new();
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            string completeQuery = "query{allEmployeeWithDepartment{name,age,departmentId,email,employeeId,department{name,departmentId}}}";
+            string graphQLQueryType = "allEmployeeWithDepartment";
+
+        }
+        catch(Exception ex)
+        {
+            throw ex;
+        }
+    }  
+}
+

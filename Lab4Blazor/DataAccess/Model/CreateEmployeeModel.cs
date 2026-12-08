@@ -11,6 +11,6 @@ namespace Lab4Blazor.DataAccess.Model
         [Required(ErrorMessage = "Age is required")]
         public int Age { get; set; }
         [Required(ErrorMessage = "Department Id is required")]
-        public int DepartmantId { get; set; }
+        public int DepartmentId { get; set; }
     }
 }
